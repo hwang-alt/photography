@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aiden Hwang · Photography</title>
+<meta name="description" content="Photography by Aiden Hwang: portraits, stage, motorsport, campus life and travel.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0a0b'/%3E%3Ccircle cx='16' cy='17' r='7' fill='none' stroke='%23d4d6db' stroke-width='2.4'/%3E%3Crect x='11' y='6' width='10' height='3' rx='1' fill='%23d4d6db'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Condensed:wght@400;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0b;--card:#141416;--ink:#f3f3f4;--ink-2:#c4c5c9;--muted:#8a8c93;--line:#26272b;--accent:#d4d6db;--mono:'Roboto Mono',ui-monospace,monospace;--cond:'Roboto Condensed','Roboto',sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.6 'Roboto',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1480px;margin:0 auto;padding:0 28px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(10,10,11,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:12px;font-family:var(--cond);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.95rem}
+.brand i{display:grid;place-items:center;width:30px;height:30px;border:1px solid var(--accent);border-radius:4px;font-style:normal;font-family:var(--mono);font-size:.68rem;letter-spacing:0;font-weight:500}
+.brand small{color:var(--muted);font-weight:400;letter-spacing:.14em;margin-left:4px}
+nav.links{display:flex;gap:26px;font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}
+nav.links a:hover{color:var(--ink)}
+.hero{position:relative;height:min(82vh,820px);min-height:460px;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;transform:scale(1.04);animation:drift 18s ease-out forwards}
+@keyframes drift{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,11,.15) 0%,rgba(10,10,11,.05) 40%,rgba(10,10,11,.92) 100%)}
+.hero .wrap{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:56px}
+.eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-2)}
+.hero h1{font-family:var(--cond);font-weight:700;text-transform:uppercase;font-size:clamp(3rem,9vw,7.4rem);line-height:.92;letter-spacing:.01em;margin:14px 0 18px}
+.hero p{max-width:560px;color:var(--ink-2);font-size:1.08rem;margin:0}
+.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;padding:34px 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:400 .74rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);background:transparent;border:1px solid var(--line);border-radius:4px;padding:9px 14px;cursor:pointer;transition:.2s}
+.chip span{color:var(--muted);margin-left:8px}
+.chip:hover{border-color:#4a4b50;color:var(--ink)}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#0a0a0b}
+.chip.on span{color:#4a4b50}
+.meta{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+#grid{position:relative;margin-bottom:80px}
+.row{display:flex;gap:8px;margin-bottom:8px}
+.ph{position:relative;overflow:hidden;background:var(--card);border-radius:3px;cursor:zoom-in;flex:none}
+.ph img{display:block;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s,transform .7s cubic-bezier(.2,.7,.2,1),filter .4s}
+.ph img.ld{opacity:1}
+.ph:hover img{transform:scale(1.035);filter:brightness(1.06)}
+.ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 11px;background:linear-gradient(transparent,rgba(0,0,0,.7));font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:#e8e8ea;opacity:0;transform:translateY(6px);transition:.3s}
+.ph:hover figcaption{opacity:1;transform:none}
+footer{border-top:1px solid var(--line);padding:56px 0 70px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:28px;align-items:flex-end}
+footer h2{font-family:var(--cond);text-transform:uppercase;font-size:2.2rem;line-height:1;margin:10px 0 0;letter-spacing:.02em}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{font:400 .74rem var(--mono);letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--line);border-radius:4px;padding:12px 18px;color:var(--ink-2);transition:.2s}
+.btn:hover{border-color:var(--accent);color:var(--ink)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:#0a0a0b}
+.btn.pri:hover{background:#bfc1c7}
+.copy{width:100%;margin-top:30px;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(6,6,7,.97);display:none;flex-direction:column}
+#lb.open{display:flex}
+#lb .stage{flex:1;display:flex;align-items:center;justify-content:center;min-height:0;padding:20px 76px 0}
+#lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:2px;box-shadow:0 30px 80px rgba(0,0,0,.6);transition:opacity .25s}
+#lb .info{display:flex;justify-content:space-between;gap:20px;padding:16px 28px 22px;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+#lb .info b{color:var(--ink);font-weight:400}
+#lb button{position:absolute;background:transparent;border:1px solid var(--line);color:var(--ink-2);width:48px;height:48px;border-radius:4px;cursor:pointer;font:300 1.3rem 'Roboto';display:grid;place-items:center;transition:.2s}
+#lb button:hover{border-color:var(--accent);color:var(--ink)}
+#lb .x{top:18px;right:18px}
+#lb .pv{left:18px;top:50%;transform:translateY(-50%)}
+#lb .nx{right:18px;top:50%;transform:translateY(-50%)}
+@media (max-width:700px){.wrap{padding:0 16px} nav.links a.hide-m{display:none} nav.links{gap:16px} .brand small{display:none} #lb .stage{padding:64px 8px 0} #lb .pv,#lb .nx{top:auto;bottom:70px;transform:none} .row{gap:5px;margin-bottom:5px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#"><i>AH</i>Aiden Hwang<small>/ Photography</small></a>
+  <nav class="links"><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<section class="hero">
+  <img src="img/full/img-1448.jpg" alt="Dancers under red stage light">
+  <div class="wrap">
+    <div class="eyebrow">Houston, TX · Sony α6400</div>
+    <h1>Light, motion<br>&amp; people</h1>
+    <p>Portraits, dance, sports and campus life, mostly shot around Rice and Houston, plus a few frames from the road.</p>
+  </div>
+</section>
+
+<main class="wrap" id="work">
+  <div class="bar"><div class="chips"><button class="chip on" data-cat="all">All<span>83</span></button><button class="chip" data-cat="portraits">Portraits<span>26</span></button><button class="chip" data-cat="stage">Stage<span>9</span></button><button class="chip" data-cat="motorsport">Sports<span>14</span></button><button class="chip" data-cat="campus">Campus & events<span>23</span></button><button class="chip" data-cat="travel">Travel<span>11</span></button></div><div class="meta" id="count">83 photographs</div></div>
+  <div id="grid"></div>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <div><div class="eyebrow">Available for portraits &amp; events</div><h2>Let's make something</h2></div>
+  <div class="btns">
+    <a class="btn pri" href="mailto:hwanga447@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/aiden-hwang-0100372b5/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <div class="copy">© 2026 Aiden Hwang · All photographs by the author</div>
+</div></footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <div class="stage"><img alt=""></div>
+  <div class="info"><span id="lbt"></span><span id="lbn"></span></div>
+  <button class="x" aria-label="Close">✕</button><button class="pv" aria-label="Previous">←</button><button class="nx" aria-label="Next">→</button>
+</div>
+
+<script>
+const PHOTOS = [{"s": "img-8618", "c": "portraits", "t": "", "r": 0.6357, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-6183", "c": "motorsport", "t": "Circuit of the Americas", "r": 1.4997, "m": "", "y": ""}, {"s": "img-8531", "c": "portraits", "t": "", "r": 1.5004, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "snapseed", "c": "travel", "t": "London", "r": 1.3333, "m": "iPhone 14 Pro", "y": "2024"}, {"s": "img-7845", "c": "campus", "t": "Rice O-Week", "r": 1.5004, "m": "Sony α6400 · Tamron 35–150mm f/2–2.8", "y": "2026"}, {"s": "img-8720", "c": "portraits", "t": "", "r": 0.6665, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-1031", "c": "stage", "t": "", "r": 0.7847, "m": "Sony α6400 · 16–50mm", "y": "2026"}, {"s": "img-7300", "c": "portraits", "t": "", "r": 1.5004, "m": "Sony NEX-7 · 18–55mm", "y": "2025"}, {"s": "img-5828", "c": "travel", "t": "Musée d'Orsay, Paris", "r": 0.75, "m": "iPhone 14 Pro", "y": "2024"}, {"s": "img-6579", "c": "motorsport", "t": "Circuit of the Americas", "r": 1.4997, "m": "", "y": ""}, {"s": "img-7109", "c": "motorsport", "t": "", "r": 1.3341, "m": "", "y": ""}, {"s": "img-2279", "c": "campus", "t": "", "r": 1.6463, "m": "Sony α6400 · Tamron 35–150mm f/2–2.8", "y": "2026"}, {"s": "img-8714", "c": "portraits", "t": "", "r": 0.6665, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-1006", "c": "stage", "t": "", "r": 1.3801, "m": "Sony α6400 · 16–50mm", "y": "2026"}, {"s": "img-7165", "c": "motorsport", "t": "", "r": 1.3333, "m": "iPhone 16 Pro", "y": "2025"}, {"s": "img-0174", "c": "campus", "t": "", "r": 1.5004, "m": "Sony α6400 · Tamron 35–150mm f/2–2.8", "y": "2026"}, {"s": "img-3217", "c": "portraits", "t": "", "r": 0.75, "m": "", "y": "2023"}, {"s": "img-9638", "c": "travel", "t": "", "r": 0.75, "m": "iPhone 16 Pro", "y": "2025"}, {"s": "img-8473", "c": "portraits", "t": "", "r": 1.5004, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-1207", "c": "stage", "t": "", "r": 1.4608, "m": "Sony α6400 · 16–50mm", "y": "2026"}, {"s": "img-0247", "c": "motorsport", "t": "Silverstone", "r": 1.1991, "m": "iPhone 14 Pro", "y": "2024"}, {"s": "img-7989", "c": "portraits", "t": "", "r": 0.9805, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-5734", "c": "travel", "t": "The Louvre, Paris", "r": 0.8564, "m": "iPhone 14 Pro", "y": "2024"}, {"s": "img-0655", "c": "campus", "t": "", "r": 1.5004, "m": "Sony α6400 · Tamron 35–150mm f/2–2.8", "y": "2026"}, {"s": "img-8519", "c": "stage", "t": "", "r": 1.5004, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-1448", "c": "stage", "t": "", "r": 1.5004, "m": "Sony α6400 · 16–50mm", "y": "2026"}, {"s": "img-7295", "c": "portraits", "t": "", "r": 1.3447, "m": "Sony NEX-7 · 18–55mm", "y": "2025"}, {"s": "img-6242", "c": "motorsport", "t": "Circuit of the Americas", "r": 1.4997, "m": "", "y": ""}, {"s": "img-9259", "c": "campus", "t": "Rice University", "r": 1.5004, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-8604", "c": "portraits", "t": "", "r": 0.6665, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "snapseed-1", "c": "travel", "t": "Paris", "r": 1.3333, "m": "iPhone 14 Pro", "y": "2024"}, {"s": "img-1884", "c": "campus", "t": "", "r": 1.5004, "m": "Sony α6400 · Tamron 35–150mm f/2–2.8", "y": "2026"}, {"s": "img-1495", "c": "stage", "t": "", "r": 1.5004, "m": "Sony α6400 · 16–50mm", "y": "2026"}, {"s": "img-7178", "c": "motorsport", "t": "", "r": 1.323, "m": "iPhone 16 Pro", "y": "2025"}, {"s": "img-7570", "c": "portraits", "t": "", "r": 0.6665, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-5622", "c": "travel", "t": "Paris", "r": 0.75, "m": "iPhone 14 Pro", "y": "2024"}, {"s": "img-8942", "c": "campus", "t": "", "r": 1.5004, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-7314", "c": "portraits", "t": "", "r": 1.5004, "m": "Sony NEX-7 · 18–55mm", "y": "2025"}, {"s": "img-1070", "c": "stage", "t": "", "r": 1.5004, "m": "Sony α6400 · 16–50mm", "y": "2026"}, {"s": "img-6247", "c": "motorsport", "t": "Circuit of the Americas", "r": 1.4997, "m": "", "y": ""}, {"s": "img-8506", "c": "portraits", "t": "", "r": 0.6665, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-4701", "c": "campus", "t": "", "r": 1.5004, "m": "Sony α6400 · Tamron 35–150mm f/2–2.8", "y": "2026"}, {"s": "snapseed-2", "c": "travel", "t": "Paris", "r": 1.3333, "m": "iPhone 14 Pro", "y": "2024"}, {"s": "img-8025", "c": "portraits", "t": "", "r": 1.5004, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-1512", "c": "stage", "t": "", "r": 1.5004, "m": "Sony α6400 · 16–50mm", "y": "2026"}, {"s": "img-0961", "c": "motorsport", "t": "Silverstone", "r": 1.4144, "m": "iPhone 14 Pro", "y": "2024"}, {"s": "img-7285", "c": "portraits", "t": "", "r": 0.6196, "m": "Sony NEX-7 · 18–55mm", "y": "2025"}, {"s": "img-2470", "c": "campus", "t": "", "r": 1.5004, "m": "Sony α6400 · Tamron 35–150mm f/2–2.8", "y": "2026"}, {"s": "img-9345", "c": "travel", "t": "Rice University", "r": 0.6665, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-8899", "c": "portraits", "t": "", "r": 0.75, "m": "iPhone 16 Pro", "y": "2025"}, {"s": "img-1956", "c": "stage", "t": "", "r": 1.3333, "m": "iPhone 14 Pro", "y": "2024"}, {"s": "img-5986", "c": "motorsport", "t": "Circuit of the Americas", "r": 1.3631, "m": "", "y": ""}, {"s": "img-7756", "c": "portraits", "t": "", "r": 0.6665, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-8931", "c": "campus", "t": "", "r": 1.5004, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-5627", "c": "travel", "t": "Paris", "r": 0.75, "m": "iPhone 14 Pro", "y": "2024"}, {"s": "img-4559", "c": "travel", "t": "New York", "r": 0.665, "m": "iPhone 14 Pro", "y": "2023"}, {"s": "img-3165", "c": "portraits", "t": "", "r": 0.75, "m": "", "y": "2023"}, {"s": "img-7590", "c": "campus", "t": "", "r": 0.6665, "m": "Sony α6400 · Tamron 35–150mm f/2–2.8", "y": "2026"}, {"s": "img-6094", "c": "motorsport", "t": "Circuit of the Americas", "r": 1.6604, "m": "", "y": ""}, {"s": "img-7059", "c": "motorsport", "t": "", "r": 0.75, "m": "iPhone 16 Pro", "y": "2025"}, {"s": "img-7288", "c": "portraits", "t": "", "r": 1.5004, "m": "Sony NEX-7 · 18–55mm", "y": "2025"}, {"s": "img-0107", "c": "campus", "t": "", "r": 1.5004, "m": "Sony α6400 · 16–50mm", "y": "2026"}, {"s": "img-9372", "c": "campus", "t": "", "r": 1.4997, "m": "", "y": ""}, {"s": "img-5534", "c": "travel", "t": "Paris", "r": 0.75, "m": "iPhone 14 Pro", "y": "2024"}, {"s": "img-7307", "c": "portraits", "t": "", "r": 1.5004, "m": "Sony NEX-7 · 18–55mm", "y": "2025"}, {"s": "img-6890", "c": "campus", "t": "", "r": 0.75, "m": "iPhone 16 Pro", "y": "2025"}, {"s": "img-5613", "c": "motorsport", "t": "Circuit of the Americas", "r": 1.4997, "m": "", "y": ""}, {"s": "img-7062", "c": "motorsport", "t": "", "r": 0.75, "m": "iPhone 16 Pro", "y": "2025"}, {"s": "img-8021", "c": "campus", "t": "", "r": 0.6665, "m": "Sony α6400 · Tamron 35–150mm f/2–2.8", "y": "2026"}, {"s": "img-7325", "c": "portraits", "t": "", "r": 1.7312, "m": "Sony NEX-7 · 18–55mm", "y": "2025"}, {"s": "img-4727", "c": "campus", "t": "", "r": 1.5004, "m": "Sony α6400 · Tamron 35–150mm f/2–2.8", "y": "2026"}, {"s": "img-3231", "c": "portraits", "t": "", "r": 0.75, "m": "", "y": "2023"}, {"s": "img-6945", "c": "campus", "t": "", "r": 0.7017, "m": "iPhone 16 Pro", "y": "2025"}, {"s": "img-7292", "c": "portraits", "t": "", "r": 1.5004, "m": "Sony NEX-7 · 18–55mm", "y": "2025"}, {"s": "img-2584", "c": "campus", "t": "", "r": 1.5004, "m": "Sony α6400 · Tamron 35–150mm f/2–2.8", "y": "2026"}, {"s": "img-8023", "c": "portraits", "t": "", "r": 0.6665, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-0761", "c": "campus", "t": "", "r": 1.5004, "m": "Sony α6400 · Tamron 35–150mm f/2–2.8", "y": "2026"}, {"s": "img-1957", "c": "portraits", "t": "", "r": 1.4992, "m": "", "y": ""}, {"s": "img-4814", "c": "campus", "t": "", "r": 1.5004, "m": "Sony α6400 · Tamron 35–150mm f/2–2.8", "y": "2026"}, {"s": "img-7718", "c": "portraits", "t": "", "r": 1.5004, "m": "Sony α6400 · 16–50mm", "y": "2025"}, {"s": "img-8895", "c": "campus", "t": "", "r": 1.4997, "m": "", "y": ""}, {"s": "img-6921", "c": "campus", "t": "", "r": 1.2611, "m": "iPhone 16 Pro", "y": "2025"}, {"s": "img-9264", "c": "campus", "t": "Rice University", "r": 1.5004, "m": "Sony α6400 · 16–50mm", "y": "2025"}];
+const grid = document.getElementById('grid'), count = document.getElementById('count');
+let cat = 'all', list = PHOTOS;
+const label = p => [p.t, p.y].filter(Boolean).join(' · ');
+function layout() {
+  const W = grid.clientWidth, gap = innerWidth <= 700 ? 5 : 8;
+  const target = W < 700 ? 190 : W < 1100 ? 270 : 330;
+  grid.innerHTML = '';
+  let row = [], sum = 0;
+  const flush = last => {
+    if (!row.length) return;
+    let h = (W - gap * (row.length - 1)) / sum;
+    if (last && h > target * 1.25) h = target;
+    const r = document.createElement('div'); r.className = 'row';
+    row.forEach(i => {
+      const p = list[i], f = document.createElement('figure'); f.className = 'ph';
+      f.style.width = (h * p.r) + 'px'; f.style.height = h + 'px'; f.style.margin = 0;
+      const im = new Image(); im.loading = 'lazy'; im.decoding = 'async'; im.alt = p.t || 'Photograph by Aiden Hwang';
+      im.onload = () => im.classList.add('ld'); im.src = 'img/thumb/' + p.s + '.jpg';
+      f.append(im);
+      const l = label(p); if (l) { const c = document.createElement('figcaption'); c.textContent = l; f.append(c); }
+      f.onclick = () => openLb(i);
+      r.append(f);
+    });
+    grid.append(r); row = []; sum = 0;
+  };
+  list.forEach((p, i) => {
+    row.push(i); sum += p.r;
+    if ((W - gap * (row.length - 1)) / sum < target) flush(false);
+  });
+  flush(true);
+}
+document.querySelectorAll('.chip').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.chip').forEach(x => x.classList.toggle('on', x === b));
+  cat = b.dataset.cat; list = cat === 'all' ? PHOTOS : PHOTOS.filter(p => p.c === cat);
+  count.textContent = list.length + ' photographs'; layout();
+});
+let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(layout, 120); });
+layout();
+
+const lb = document.getElementById('lb'), lbi = lb.querySelector('img');
+let cur = 0;
+function show(i) {
+  cur = (i + list.length) % list.length; const p = list[cur];
+  lbi.style.opacity = 0;
+  const n = new Image(); n.onload = () => { lbi.src = n.src; lbi.alt = p.t || 'Photograph by Aiden Hwang'; lbi.style.opacity = 1; };
+  n.src = 'img/full/' + p.s + '.jpg';
+  document.getElementById('lbt').innerHTML = [p.t ? '<b>' + p.t + '</b>' : '', p.m, p.y].filter(Boolean).join(' &nbsp;·&nbsp; ');
+  document.getElementById('lbn').textContent = String(cur + 1).padStart(2, '0') + ' / ' + String(list.length).padStart(2, '0');
+  [cur + 1, cur - 1].forEach(j => { const q = list[(j + list.length) % list.length]; new Image().src = 'img/full/' + q.s + '.jpg'; });
+}
+function openLb(i) { show(i); lb.classList.add('open'); document.body.style.overflow = 'hidden'; }
+function closeLb() { lb.classList.remove('open'); document.body.style.overflow = ''; }
+lb.querySelector('.x').onclick = closeLb;
+lb.querySelector('.pv').onclick = e => { e.stopPropagation(); show(cur - 1); };
+lb.querySelector('.nx').onclick = e => { e.stopPropagation(); show(cur + 1); };
+lb.querySelector('.stage').onclick = e => { if (e.target !== lbi) closeLb(); };
+addEventListener('keydown', e => {
+  if (!lb.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLb(); if (e.key === 'ArrowRight') show(cur + 1); if (e.key === 'ArrowLeft') show(cur - 1);
+});
+let tx = null;
+lb.addEventListener('touchstart', e => tx = e.touches[0].clientX, {passive: true});
+lb.addEventListener('touchend', e => { if (tx === null) return; const d = e.changedTouches[0].clientX - tx; if (Math.abs(d) > 50) show(cur + (d < 0 ? 1 : -1)); tx = null; });
+</script>
+</body>
+</html>
